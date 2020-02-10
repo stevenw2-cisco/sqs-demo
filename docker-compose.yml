@@ -1,0 +1,12 @@
+version: "3.7"
+services:
+  qhost_consumer:
+    build:
+      context: .
+      dockerfile: Dockerfile_sqs_demo_consumer
+
+  qhost_producer:
+    build:
+      context: .
+      dockerfile: Dockerfile_sqs_demo_producer
+
